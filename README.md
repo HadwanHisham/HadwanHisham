@@ -10,7 +10,7 @@ I like turning messy operational data (logs, tickets, user accounts) into clear 
 | Project | What it does | Built with |
 |---|---|---|
 | [MyKad Subsidy Log Analyzer](https://github.com/HadwanHisham/mykad-subsidy-log-analyzer) | Reads fuel station payment terminal logs and explains why a MyKad subsidy transaction failed, with the exact log lines as evidence. Masks IC and card numbers. | Python, Tkinter |
-| [Beyond Word](https://github.com/HadwanHisham/FYP-2) | Anonymous confession app for university students, with admin moderation. Final year project, Grade A. | Flutter, Firebase |
+| [Univo](https://github.com/HadwanHisham/univo) | Anonymous community app for IIUM students: topics, Q&A with best answers, polls, kulliyyah and mahallah tags, an activity inbox and moderation, protected by server-side security rules. Rebuilt from my final year project, Beyond Word (Grade A). | Flutter, Firebase |
 
 ### Experience
 
